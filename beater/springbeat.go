@@ -9,7 +9,7 @@ import (
     "github.com/elastic/beats/libbeat/beat"
     "github.com/elastic/beats/libbeat/common"
     "github.com/elastic/beats/libbeat/logp"
-    "github.com/elastic/beats/libbeat/publisher"
+    "github.com/elastic/beats/libbeat/publisher/client"
 
     "github.com/consulthys/springbeat/config"
 )
@@ -17,7 +17,7 @@ import (
 type Springbeat struct {
     done   chan struct{}
     config config.Config
-    client publisher.Client
+    client client.Client
 
     urls            []*url.URL
 
